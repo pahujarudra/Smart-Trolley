@@ -1,0 +1,197 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# Node.js Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Next.js Build Output
+.next/
+out/
+build/
+dist/
+
+# Backend Generated Files
+backend/bills.json
+backend/sessions.json
+
+# Python Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Logs
+logs/
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.cache
+
+# Build Artifacts
+*.o
+*.a
+*.lib
+*.exe
+*.out
+*.app
+
+# Arduino Build Files
+*.hex
+*.elf
+*.bin
+*.map
+
+# Compiled Python Files
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.virtualenv/
+.venv/
+virtualenv/
+
+# Database Files (if any)
+*.sqlite
+*.sqlite3
+*.db
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Certificate Files (keep these secret!)
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+
+# Secrets and Configuration (DO NOT COMMIT)
+secrets.json
+config.local.json
+credentials.json
+
+# Large Media Files (optional)
+# Uncomment if you don't want to track images/videos
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.mp4
+# *.avi
+
+# Documentation Build
+docs/_build/
+site/
+
+# macOS
+*.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Arduino IDE
+libraries/
+hardware/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Vercel
+.vercel
+
+# Render
+.render/
+
+# Dependency Directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Output of 'npm pack'
+*.tgz
+
+# Temporary folders
+tmp/
+temp/
+
+# Screenshot/Test Images
+scan_*.jpg
+test_images/
+
+# Private Notes
+NOTES.md
+TODO.md
+PRIVATE.md
